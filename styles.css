@@ -87,3 +87,19 @@ body,.shop,.product,footer,header,.inner-page header{
   }
   .hero-inner{padding-top:220px}
 }
+
+/* One consistent line treatment across the site. */
+:root{--line-width:2px;--line-color:var(--rust)}
+header{border-bottom:var(--line-width) solid var(--line-color)}
+main>section{border-top:0;border-bottom:var(--line-width) solid var(--line-color)}
+footer{border-top:0}
+.section-head,.cart-line{border-bottom:var(--line-width) solid var(--line-color)}
+.footer-bottom{border-top:var(--line-width) solid var(--line-color)}
+.sign-panel,.product,#giving-form,dialog,.button,.choices span,.custom input,.size select{
+  border:var(--line-width) solid var(--line-color);
+  box-shadow:none;
+}
+.primary,.product-info .button{box-shadow:none}
+.primary:hover,.outline:hover,.choices input:checked+span,.cart-head .outline,.cart-controls .outline{
+  border-color:var(--line-color);
+}
