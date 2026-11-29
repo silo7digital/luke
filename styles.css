@@ -111,3 +111,8 @@ footer{border-top:0}
 @media(max-width:650px){.pastor-bio-grid{grid-template-columns:1fr;gap:32px}.luke-portrait{max-width:100%}#socials{margin-top:45px}}
 
 .socials-page #socials{margin-top:0}.socials-page #socials h2{margin-bottom:25px}
+
+.product-photo.journal{display:grid;place-items:center;background-image:none;background-color:var(--cream);padding:25px}
+.journal-placeholder{width:66%;aspect-ratio:2/3;display:flex;flex-direction:column;justify-content:center;padding:18px;background:var(--navy);color:var(--cream);text-align:center}
+.journal-placeholder span{font-family:"Bebas Neue",Impact,sans-serif;font-size:clamp(23px,2.4vw,36px);line-height:1}
+.journal-placeholder small{font-family:"DM Sans",sans-serif;font-size:12px;margin-top:20px;line-height:1.5}

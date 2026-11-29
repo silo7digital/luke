@@ -1,9 +1,9 @@
 "use strict";
 
 const products = [
+  { id: "journal", name: "#perspective Journal", price: 2400, alt: "Journal placeholder. Cover in progress." },
   { id: "cap", name: "Road Cap", price: 2800, alt: "Navy baseball cap mockup" },
-  { id: "black-tee", name: "Second Mile Tee", price: 3200, sizes: true, alt: "Black cotton tee mockup" },
-  { id: "bottle", name: "Mile Two Bottle", price: 2400, alt: "Charcoal stainless steel bottle mockup" }
+  { id: "black-tee", name: "Second Mile Tee", price: 3200, sizes: true, alt: "Black cotton tee mockup" }
 ];
 
 const sizes = ["S", "M", "L", "XL", "XXL"];
@@ -42,7 +42,7 @@ const cartStatus = byId("cart-status");
 const productList = byId("products");
 if (productList) productList.innerHTML = products.map(product => `
   <article class="product">
-    <div class="product-photo ${product.id}" role="img" aria-label="${product.alt}"></div>
+    <div class="product-photo ${product.id}" role="img" aria-label="${product.alt}">${product.id === "journal" ? '<div class="journal-placeholder"><span>#perspective</span><small>Journal · Cover in progress</small></div>' : ""}</div>
     <div class="product-info">
       <h3>${product.name}</h3>
       <p>${money(product.price)}</p>
