@@ -60,3 +60,13 @@ footer{background:#151515 url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARg
 dialog{border-radius:4px;border-top:5px solid var(--gold)}
 @media(max-width:900px){.brand span{font-size:25px}}
 @media(max-width:650px){h1{font-size:clamp(54px,15vw,86px)}h2{font-size:48px}.brand span{font-size:24px}.brand small{font-size:10px}.hero-copy{font-size:16px}.hero-inner{padding-top:195px}.sign-panel{padding:32px}.product-info{padding:24px}}
+
+/* Worn metal borders connect the interface to the original shield. */
+header{border-bottom:3px solid var(--rust)}
+.button,.choices span{border:1px solid #c4552e99}
+.button.primary,.product-info .button{background-color:var(--gold);background-image:var(--worn-surface);border-color:var(--rust)}
+.sign-panel,.product,#giving-form{border:2px solid #c4552eb3;box-shadow:inset 0 0 0 1px #f4e9d744}
+.section-head{border-bottom:3px solid var(--rust)}
+.pastor-section{border-block:3px solid #c4552eb3}
+.contact-section{border-top:3px solid var(--rust)}
+footer{border-top:2px solid #c4552e99}
