@@ -89,9 +89,9 @@ body,.shop,.product,footer,header,.inner-page header{
 }
 
 /* One consistent line treatment across the site. */
-:root{--line-width:2px;--line-color:var(--rust)}
+:root{--line-width:5px;--line-color:var(--rust)}
 header{border-bottom:var(--line-width) solid var(--line-color)}
-main>section{border-top:0;border-bottom:var(--line-width) solid var(--line-color)}
+main>section[class]{border-top:0;border-bottom:var(--line-width) solid var(--line-color)}
 footer{border-top:0}
 .section-head,.cart-line{border-bottom:var(--line-width) solid var(--line-color)}
 .footer-bottom{border-top:var(--line-width) solid var(--line-color)}
