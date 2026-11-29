@@ -1,65 +1,13 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="The 2 Mile Pastor and Second Mile Ministries. Explore giving and merchandise in the website demo.">
-<title>The 2 Mile Pastor | Second Mile Ministries</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=verse-under-mile">
-<script src="shop.js" defer></script>
-</head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="The 2 Mile Pastor. Same people. A further story. Discover Second Mile Ministries, explore merchandise, and give."><title>The 2 Mile Pastor — Second Mile Ministries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=nov29"><script src="shop.js" defer></script></head>
 <body>
-<header class="masthead" id="top">
-  <div class="wrap masthead-inner">
-    <a class="brand" href="#top"><img src="assets/2mp-sign.jpg" width="58" height="56" alt=""><span>The 2 Mile Pastor<small>Second Mile Ministries</small></span></a>
-    <nav aria-label="Main navigation">
-      <a href="#mission">Mission</a><a href="#shop">Shop</a><a href="#give">Give</a>
-      <button class="cart-toggle" id="open-cart" type="button">Cart <span id="cart-count">0</span></button>
-    </nav>
-  </div>
-</header>
+<header id="top"><div class="wrap nav-row"><a class="brand" href="#top" aria-label="The 2 Mile Pastor home"><img src="assets/2mp-sign.jpg" width="62" height="60" alt="2MP sign"><span>The 2 Mile Pastor<small>Second Mile Ministries</small></span></a><nav aria-label="Main navigation"><a href="#top">Home</a><a href="#mission">The ministry</a><a href="#shop">Merch</a><button id="open-cart" type="button">Cart <span id="cart-count">0</span></button><a class="button primary nav-give" href="#give">Give now</a></nav></div></header>
 <main>
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap hero-inner">
-      <h1 id="hero-title">Go the<br><em>second mile.</em></h1>
-      <p class="hero-line">Discipleship changes everything.</p>
-      <div class="actions">
-        <a class="button primary" href="#give">Give now <span aria-hidden="true">↗</span></a>
-        <a class="button outline" href="#shop">Shop merch</a>
-      </div>
-    </div>
-  </section>
-  <section class="mission" id="mission" aria-labelledby="mission-title">
-    <div class="wrap mission-inner">
-      <div>
-        <p class="label">James 1:22</p>
-        <h2 id="mission-title">Same people.<br>A further story.</h2>
-      </div>
-      <p class="mission-copy">Second Mile Ministries is about putting faith into practice. Hear the Word, live it out, and go further for the people around you.</p>
-    </div>
-  </section>
-  <section class="shop" id="shop" aria-labelledby="shop-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="shop-title">2MP Merch</h2>
-        <p>Demo catalog · Sample prices in USD</p>
-      </div>
-      <div class="products" id="products"></div>
-      <p id="shop-status" class="sr-only" role="status"></p>
-      <noscript>Enable JavaScript to use the demo store and giving form.</noscript>
-    </div>
-  </section>
-  <section class="giving" id="give" aria-labelledby="giving-title">
-    <div class="wrap giving-inner">
-      <div>
-        <p class="label">Second Mile Ministries</p>
-        <h2 id="giving-title">Give now.</h2>
-        <p>Support the work of Second Mile Ministries.</p>
-      </div>
-      <form id="giving-form">
+<section class="hero" aria-labelledby="hero-title"><div class="wrap hero-inner"><p class="eyebrow">The 2 Mile Pastor</p><h1 id="hero-title">Same people.<br><span>A further story.</span></h1><p class="hero-copy">Faith lived out. People loved well.<br>Discipleship that goes the second mile.</p><div class="actions"><a class="button primary" href="#give">Give now</a><a class="button outline" href="#shop">Explore the store</a></div></div></section>
+<section id="mission" class="intro"><div class="wrap intro-grid"><div class="intro-copy"><p class="eyebrow">Second Mile Ministries</p><h2>Go further.<br><span>Walk mile two.</span></h2><p>Discipleship changes everything. Second Mile Ministries is about putting faith into practice — hearing the Word, living it out, and going further for the people around us.</p><div class="principles"><p><i aria-hidden="true">✓</i> People. Purpose. Progress.</p><p><i aria-hidden="true">✓</i> For His glory.</p></div><a class="button primary" href="#give">Support the ministry</a></div><div class="sign-panel"><img src="assets/2mp-sign.jpg" width="408" height="394" alt="The 2MP Second Mile Pastor highway sign"><p>Discipleship changes everything.</p></div></div></section>
+<section class="shop" id="shop"><div class="wrap"><div class="section-head"><div><p class="eyebrow">The second mile collection</p><h2>Wear the journey.</h2></div><p class="catalog-note">Demo collection · Sample prices in USD</p></div><div id="products" class="products"></div><p id="shop-status" class="sr-only" role="status"></p><noscript>Enable JavaScript to use the demo store.</noscript></div></section>
+<section class="giving" id="give" aria-labelledby="giving-title"><div class="wrap giving-grid"><div><p class="eyebrow">Make room for the next mile</p><h2 id="giving-title">Be part of<br><span>the further story.</span></h2><p>Support the work of Second Mile Ministries.</p></div>      <form id="giving-form">
         <fieldset>
           <legend>Frequency</legend>
           <div class="choices">
@@ -82,12 +30,8 @@
         <button class="button primary" type="submit">Simulate donation</button>
         <p class="demo-note">Demo only. No payment details are collected.</p>
         <p id="giving-status" role="status"></p>
-      </form>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap"><a href="#top">The 2 Mile Pastor / Second Mile Ministries</a><span>James 1:22</span></div></footer>
-<dialog id="cart" aria-labelledby="cart-title">
+      </form></div></section>
+</main><footer><div class="wrap footer-top"><a href="#top" class="footer-brand">The 2 Mile Pastor<small>Second Mile Ministries</small></a><p>People. Purpose. Progress.<br>For His glory.</p><nav aria-label="Footer navigation"><a href="#mission">The ministry</a><a href="#shop">Merch</a><a href="#give">Give</a></nav></div><div class="wrap footer-bottom">Website demo for Second Mile Ministries</div></footer><dialog id="cart" aria-labelledby="cart-title">
   <div class="cart-head">
     <h2 id="cart-title">Your cart</h2>
     <form method="dialog"><button class="button outline" aria-label="Close cart" autofocus>Close</button></form>
@@ -99,6 +43,4 @@
   </div>
   <p class="demo-note">Demo only. No orders or payments are processed.</p>
   <p id="cart-status" role="status"></p>
-</dialog>
-</body>
-</html>
+</dialog></body></html>
