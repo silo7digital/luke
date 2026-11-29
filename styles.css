@@ -60,3 +60,8 @@ body,.shop,.product,footer,header,.inner-page header{
 
 /* Solid shop surface separates the store from its asphalt frame. */
 .shop{background-color:var(--ink);background-image:none}
+
+/* Reference-site rounded controls and panels. */
+.button,.choices span{border-radius:40px}
+.sign-panel,.product,#giving-form,dialog{border-radius:24px}
+.custom input,.size select{border-radius:8px}
