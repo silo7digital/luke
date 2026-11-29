@@ -1,7 +1,7 @@
 "use strict";
 
 const products = [
-  { id: "journal", name: "#perspective Journal", price: 2400, alt: "Journal placeholder. Cover in progress." },
+  { id: "journal", name: "#perspective Journal", price: 2400, alt: "#perspective softcover journal with supplied cover artwork" },
   { id: "cap", name: "Road Cap", price: 2800, alt: "Navy baseball cap mockup" },
   { id: "black-tee", name: "Second Mile Tee", price: 3200, sizes: true, alt: "Black cotton tee mockup" }
 ];
