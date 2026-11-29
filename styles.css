@@ -116,3 +116,5 @@ footer{border-top:0}
 .journal-placeholder{width:66%;aspect-ratio:2/3;display:flex;flex-direction:column;justify-content:center;padding:18px;background:var(--navy);color:var(--cream);text-align:center}
 .journal-placeholder span{font-family:"Bebas Neue",Impact,sans-serif;font-size:clamp(23px,2.4vw,36px);line-height:1}
 .journal-placeholder small{font-family:"DM Sans",sans-serif;font-size:12px;margin-top:20px;line-height:1.5}
+
+.product-photo.cap{background-image:url("assets/2mp-patch-cap.jpg");background-size:cover;background-position:center}
