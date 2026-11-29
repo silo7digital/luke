@@ -109,3 +109,5 @@ footer{border-top:0}
 .pastor-bio-grid h2{margin-bottom:25px}
 #socials{margin-top:60px}
 @media(max-width:650px){.pastor-bio-grid{grid-template-columns:1fr;gap:32px}.luke-portrait{max-width:100%}#socials{margin-top:45px}}
+
+.socials-page #socials{margin-top:0}.socials-page #socials h2{margin-bottom:25px}
