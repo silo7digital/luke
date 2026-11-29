@@ -1,5 +1,3 @@
-# The 2 Mile Pastor
+# Second Mile Ministries
 
-Static website demo for Second Mile Ministries. Open index.html or serve the repository root. The store, cart, and giving form are demonstrations. Products and prices are illustrative. Payments are simulated.
-
-Typography uses DM Sans and Oswald from Google Fonts. The original sign logo is supplied brand artwork. Highway and merchandise photos are generated demo assets.
+Static demo with separate Home, About, 2 Mile Pastor, Shop, Contact, and Give pages. Serve the repository root. Cart persists across pages. Products and prices are illustrative. Checkout and donation forms simulate confirmation. Luke's supplied text-to-give and mail details are available on Give.

@@ -39,7 +39,8 @@ const shopStatus = byId("shop-status");
 const cartStatus = byId("cart-status");
 
 // Product and variant strings are defined above. Storage contributes only validated quantities.
-byId("products").innerHTML = products.map(product => `
+const productList = byId("products");
+if (productList) productList.innerHTML = products.map(product => `
   <article class="product">
     <div class="product-photo ${product.id}" role="img" aria-label="${product.alt}"></div>
     <div class="product-info">
@@ -91,7 +92,7 @@ function saveCart() {
   renderCart();
 }
 
-byId("products").addEventListener("click", event => {
+productList?.addEventListener("click", event => {
   const button = event.target.closest("button[data-product]");
   if (!button) return;
   const id = button.dataset.product;
@@ -140,6 +141,7 @@ byId("checkout").addEventListener("click", () => {
 });
 
 const givingForm = byId("giving-form");
+if (givingForm) {
 const customAmount = givingForm.elements.customAmount;
 
 function syncGivingAmount() {
@@ -163,4 +165,5 @@ givingForm.addEventListener("submit", event => {
 });
 
 syncGivingAmount();
+}
 renderCart();
