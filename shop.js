@@ -42,9 +42,10 @@ const cartStatus = byId("cart-status");
 const productList = byId("products");
 if (productList) productList.innerHTML = products.map(product => `
   <article class="product">
-    <div class="product-photo ${product.id}" role="img" aria-label="${product.alt}">${product.id === "journal" ? '<div class="journal-placeholder"><span>#perspective</span><small>Journal · Cover in progress</small></div>' : ""}</div>
+    <div class="product-photo ${product.id}" role="img" aria-label="${product.alt}"></div>
     <div class="product-info">
       <h3>${product.name}</h3>
+      ${product.id === "journal" ? '<small>Cover in progress</small>' : ""}
       <p>${money(product.price)}</p>
       ${product.sizes ? `
         <label class="size">Size
