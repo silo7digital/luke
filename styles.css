@@ -103,3 +103,9 @@ footer{border-top:0}
 .primary:hover,.outline:hover,.choices input:checked+span,.cart-head .outline,.cart-controls .outline{
   border-color:var(--line-color);
 }
+
+.pastor-bio-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:60px;align-items:center}
+.luke-portrait{display:block;width:100%;height:auto;max-width:420px;border:var(--line-width) solid var(--line-color);border-radius:24px}
+.pastor-bio-grid h2{margin-bottom:25px}
+#socials{margin-top:60px}
+@media(max-width:650px){.pastor-bio-grid{grid-template-columns:1fr;gap:32px}.luke-portrait{max-width:100%}#socials{margin-top:45px}}
